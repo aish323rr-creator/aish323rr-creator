@@ -1,4 +1,9 @@
 ## Hi there 👋
+I'm Aisha Saxena, welcome to my GitHub Profile!
+Check out my portfolio here:
+LINK: https://aishas-personal-portfolio.netlify.app 
+Also see my latest assignments:
+LINK: 
 
 <!--
 **aish323rr-creator/aish323rr-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
